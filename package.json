@@ -1,0 +1,1 @@
+{"type":"commonjs","name":"seebase","private":true,"scripts":{"test":"node tests/engine.test.js && node tests/content.test.js && node tests/sql.test.mjs"}}
